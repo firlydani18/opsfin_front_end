@@ -1,0 +1,9 @@
+{
+  "name": "OpsFin v10 — Personal Finance",
+  "short_name": "OpsFin",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": []
+}
